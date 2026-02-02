@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "657979131466",
+    "project_id": "eduguard-7c2f3",
+    "storage_bucket": "eduguard-7c2f3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:657979131466:android:385f06bbc1ac5dcc9e88b3",
+        "android_client_info": {
+          "package_name": "com.example.edurise"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyApf-3F0nkYjPGt4gi2SCLdzUf4tqa8IuY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

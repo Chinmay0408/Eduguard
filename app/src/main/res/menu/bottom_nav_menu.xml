@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_dashboard"
+        android:icon="@drawable/dashboard_icon"
+        android:title="Dashboard"/>
+    <item
+        android:id="@+id/nav_colleges"
+        android:icon="@drawable/colleges_icon"
+        android:title="Colleges"/>
+    <item
+        android:id="@+id/nav_analytics"
+        android:icon="@drawable/analytics_icon"
+        android:title="Analytics"/>
+    <item
+        android:id="@+id/nav_profile"
+        android:icon="@drawable/profile_icon"
+        android:title="Profile"/>
+</menu>

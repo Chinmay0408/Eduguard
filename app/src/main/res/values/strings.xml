@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">EduGuard</string>
+    <string-array name="portal">
+        <item>Super Admin</item>
+        <item>Admin</item>
+        <item>HOD</item>
+        <item>Faculty</item>
+        <item>Parent</item>
+    </string-array>
+</resources>
